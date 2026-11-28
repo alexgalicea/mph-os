@@ -57,6 +57,11 @@ Trouble codes and readiness monitors are a tap away, and alerts pop up if someth
 </table>
 
 ### And more
+- **Set up for your car:** a short first-run setup picks your car (or year, make and model), so tank size, economy and redline fit it.
+- **Drive summary when you park:** distance, time, fuel and MPG against your average.
+- **Next turn and now playing on every screen,** in a slim bar wherever you are in the app.
+- **Spoken warnings:** overheating, charging, low battery and redline alerts read out over Maps and music.
+- **Trouble codes explained:** what each code means, how urgent it is and what to do, offline.
 - **Split screen:** Maps or Waze beside a slim MPH OS panel with speed, next turn, fuel on arrival and music.
 - **Learned destinations:** one-tap Home, Work and favorites, plus "Heading to…?" suggestions from when you usually go.
 - **Driver profiles:** each driver's places, look and preferences switch automatically when their phone connects.
@@ -88,14 +93,12 @@ GitHub-only (recent calls, and updates from this page). This GitHub version alwa
 
 Planned for upcoming releases. Plans can change.
 
-- **Always-on essentials:** next turn and now playing pinned to the dock on every screen.
 - **Moving vs parked layouts:** bigger targets and fewer choices while driving.
 - **Customizable dock:** drag to reorder and pin your favorite apps and actions.
 - **Universal search:** settings, apps, contacts and places in one box.
 - **Widgets:** your favorite apps' widgets on the Cockpit.
 - **Weather radar** with the past hour of rain.
 - **Speed camera alerts.**
-- **Drive summary** when you park: distance, time, fuel and MPG against your average.
 - **Smarter suggestions:** the call, music or place you usually pick at this time.
 
 ## FAQ
