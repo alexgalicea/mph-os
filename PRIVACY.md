@@ -1,6 +1,6 @@
 # MPH OS privacy policy
 
-_Last updated: November 22, 2026_
+_Last updated: November 29, 2026_
 
 MPH OS is a home screen for Android in-car displays. It is built to work on your device, without accounts,
 ads or tracking. This policy covers the MPH OS app from Google Play and from this repository's Releases.
@@ -16,6 +16,11 @@ Everything MPH OS records or reads is kept on your device and is never uploaded 
 - **Microphone** audio, used only when you tap the mic to dictate a reply or a music request. Speech is turned into
   text by your device's speech recognition service, under that service's own terms.
 - **Camera** images, shown live on screen when you open the camera view. Nothing is recorded.
+- **Music files** on your device, read only to list and play them in Media → On this phone.
+- **Downloaded maps and road data** for offline maps and directions, and the places you picked as destinations.
+- **MPH Connect** (optional): what your linked phone shares with your car screen (music, messages, calls) goes
+  directly between the two devices over your local network or the phone's hotspot, encrypted with a key made
+  when you pair them. It never passes through a server.
 
 You can erase all of it by clearing MPH OS's storage or uninstalling the app.
 
@@ -23,6 +28,17 @@ You can erase all of it by clearing MPH OS's storage or uninstalling the app.
 
 - **Weather**: your approximate location (rounded to about 1 km) is sent to
   [Open-Meteo](https://open-meteo.com/en/terms) to get the forecast. No other data is sent with it.
+- **Map** (Cockpit live map, offline areas): map tiles are downloaded from [OpenFreeMap](https://openfreemap.org/)
+  for the area shown or the area you choose to save. Like any web request, this reveals your device's IP address
+  and which area's tiles are fetched.
+- **Place search** (Where to?): what you type and your approximate location (rounded to about 1 km, to rank
+  nearby results first) are sent to [Photon](https://photon.komoot.io/) by komoot. Searches without signal use
+  only places saved on your device.
+- **Directions**: routes are worked out on your device. The road data for your region is downloaded once from
+  [brouter.de](https://brouter.de/) when you ask for it.
+- **Internet radio**: your approximate location (rounded to about 1 km) is sent to the
+  [Radio Browser](https://www.radio-browser.info/) directory to list nearby stations; the station you play streams
+  from that station's own server.
 - **Update checks** (the version from this repository only): the app asks GitHub whether a newer release exists.
   The Google Play version is updated by Google Play instead.
 - **Links you tap**, such as opening Google Maps, Waze, a web search for a trouble code, or Ko-fi, open in those
@@ -37,7 +53,7 @@ you decline:
 
 | Permission | Used for |
 | --- | --- |
-| Location | Night mode at sunset, weather, and GPS speed for the driving lock when no OBD adapter is connected |
+| Location | Night mode at sunset, weather, the live map and directions, nearby radio stations, and GPS speed for the driving lock when no OBD adapter is connected |
 | Bluetooth | Connecting to your OBD-II adapter and recognizing which driver's phone is connected |
 | Contacts, Phone | Favorites and one-tap calling |
 | Calendar | Today's events with directions |
@@ -45,6 +61,8 @@ you decline:
 | Camera | The live camera view |
 | Notification access | Now playing, next turn, messages and calls on the dashboard |
 | Do Not Disturb access | Optional driving mode |
+| Music and audio (files) | Playing music stored on the device (Media → On this phone) |
+| Nearby devices on your local network | Wi-Fi OBD-II adapters and linking with MPH Connect on your phone |
 
 ## Children
 

@@ -5,7 +5,7 @@
 # MPH OS
 
 **A dashboard home screen for Android in-car displays.**<br>
-Live engine data, navigation, music, calls and messages, at a glance. In English and Spanish.
+Live engine data, offline maps and directions, music, calls and messages, at a glance. In English and Spanish.
 
 [![Latest release](https://img.shields.io/github/v/release/alexgalicea/mph-os?label=latest&color=38bdf8)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/alexgalicea/mph-os/total?color=6366f1)](../../releases)
@@ -35,6 +35,17 @@ on one screen, so you rarely need to switch apps while driving.
 
 <img src="docs/images/feature-cockpit.webp" alt="Cockpit with live engine data, next turn and now playing" width="100%">
 
+Press and hold a panel to **rearrange the Cockpit**: put the map, your car or your music in the big spot, mirror the
+layout, and pick what the three small tiles show (fuel, range, speed, RPM, temperatures and more).
+
+### A live map that works without signal
+The Cockpit's navigation panel is a live map that follows your car. Save the area around you (10, 20 or 40 km)
+and it keeps drawing streets with no signal at all. **MPH OS also finds routes on the device:** search a place, tap
+it, and get turn-by-turn directions with spoken turns and automatic rerouting, even offline once your region's road
+data is saved. Google Maps and Waze are still one tap away.
+
+<img src="docs/images/feature-map.webp" alt="Cockpit with the live map in the big panel and the next turn" width="100%">
+
 ### Real gauges from your OBD-II port
 Tachometer, speed, engine load, throttle, coolant, CVT fluid and battery, live from a Bluetooth OBD-II adapter.
 Trouble codes and readiness monitors are a tap away, and alerts pop up if something runs hot.
@@ -52,11 +63,19 @@ Trouble codes and readiness monitors are a tap away, and alerts pop up if someth
 </tr>
 <tr>
 <td width="50%"><img src="docs/images/feature-call.webp" alt="Incoming call banner"><br><b>Calls that don't take over.</b> Answer or decline from a banner while navigation and music stay on screen.</td>
-<td width="50%"><img src="docs/images/feature-hud.webp" alt="Holographic HUD style"><br><b>Make it yours.</b> Classic or holographic HUD style, three accent colors and automatic night mode at sunset.</td>
+<td width="50%"><img src="docs/images/feature-hud.webp" alt="Holographic HUD style"><br><b>Make it yours.</b> Ten styles: Classic, HUD, Racing, Minimal, Retro, Luxury and four movie-inspired looks, with automatic night mode at sunset.</td>
 </tr>
 </table>
 
+<img src="docs/images/feature-styles.webp" alt="Racing, Retro, Neon Rain and Luxury styles" width="100%">
+
 ### And more
+- **Internet radio:** stations near you, search by name or genre, favorites; it plays like any music app, so your car's
+  own screen and steering-wheel buttons work with it.
+- **Music on this phone:** songs, albums and artists stored on the device, with search and shuffle.
+- **MPH Connect (beta):** a companion app for your phone. Link it once with a QR code and your car screen shows your
+  phone's music, messages and calls, over your Wi-Fi or the phone's hotspot. Download `mph-connect-<version>.apk`
+  from the same release.
 - **Set up for your car:** a short first-run setup picks your car (or year, make and model), so tank size, economy and redline fit it.
 - **Drive summary when you park:** distance, time, fuel and MPG against your average.
 - **Next turn and now playing on every screen,** in a slim bar wherever you are in the app.
@@ -83,6 +102,8 @@ Trouble codes and readiness monitors are a tap away, and alerts pop up if someth
 | Device | Android 7 or newer: head unit, tablet or in-car Android setup |
 | Live car data (optional) | An ELM327-compatible OBD-II adapter. **Bluetooth Classic** (OBDLink MX+, LX…) is fully supported. **Bluetooth LE** (Vgate iCar Pro BLE, vLinker, OBDLink CX…) and **Wi-Fi** adapters are new and in **beta**: please report how yours works in [Issues](../../issues). |
 | Next turn and messages | Notification access, asked the first time you use them |
+| Offline maps and directions (optional) | A one-time download while on Wi-Fi: about 12–40 MB of map per area, and 30–150 MB of road data for your region |
+| MPH Connect (optional) | An Android 8+ phone on the same Wi-Fi as the car screen, or sharing its hotspot with it |
 
 **Updates:** Settings → Updates checks this page for new versions. Android always asks before installing.
 
@@ -110,9 +131,11 @@ fuel and more) works with most cars from 1996 on. Extra Honda signals such as CV
 **Does it replace Android Auto or CarPlay?** It's a home screen for Android screens in the car. It doesn't run
 inside Android Auto or CarPlay.
 
-**What data does it collect?** None leaves your device: trips, fuel history and settings are stored locally.
-Weather uses your approximate location with Open-Meteo; updates are checked against this GitHub page. See the
-[privacy policy](PRIVACY.md).
+**What data does it collect?** Nothing about you is collected: trips, fuel history and settings are stored on your
+device, and MPH Connect talks straight to your phone, encrypted, never through a server. A few features use online
+services: weather (Open-Meteo), map tiles (OpenFreeMap), place search (Photon), road data for directions
+(brouter.de) and the radio directory (Radio Browser), with your location rounded to about 1 km where one is needed.
+See the [privacy policy](PRIVACY.md).
 
 **Is the code open source?** Not at the moment. This repository hosts the releases.
 
@@ -129,12 +152,23 @@ km/L o L/100 km** (Ajustes → Pantalla → Idioma y unidades; Auto sigue tu tel
 3. Para datos del motor necesitas un adaptador OBD-II compatible con ELM327. Bluetooth clásico funciona; Bluetooth LE y
    Wi-Fi están en **beta**.
 
+**Novedades:** diez estilos, radio por internet, un mapa en vivo que funciona sin señal, indicaciones paso a paso de
+MPH OS (también sin conexión), paneles del Cockpit que puedes reacomodar, la música guardada en el teléfono y
+**MPH Connect** (beta) para ver la música, los mensajes y las llamadas de tu teléfono en la pantalla del auto.
+
 Es gratis. Si te sirve, puedes apoyar el desarrollo en **[Ko-fi](https://ko-fi.com/alexgalicea)**.
 
 ## Support
 
 MPH OS is free. If it makes your drive better, you can support development on
 **[Ko-fi](https://ko-fi.com/alexgalicea)** ☕
+
+## Credits
+
+Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, map tiles by
+[OpenFreeMap](https://openfreemap.org/) © [OpenMapTiles](https://openmaptiles.org/). Directions by
+[BRouter](https://github.com/abrensch/brouter) (MIT). Place search by [Photon](https://photon.komoot.io/) (komoot).
+Radio stations from [Radio Browser](https://www.radio-browser.info/). Weather from [Open-Meteo](https://open-meteo.com/).
 
 ## Safety and license
 
