@@ -46,6 +46,14 @@ data is saved. Google Maps and Waze are still one tap away.
 
 <img src="docs/images/feature-map.webp" alt="Cockpit with the live map in the big panel and the next turn" width="100%">
 
+### Drive view: a 3D map from behind your car
+Tap **Drive view** on the map and it fills the screen, seen from just behind your car. The camera turns as you turn
+and pulls back as you speed up, buildings stand up in 3D, your route glows ahead and the sky follows the real
+sunrise and sunset where you are. See-through cards keep your speed, the next turn, music, fuel and arrival time
+on top. It's free and works offline wherever the map is saved.
+
+<img src="docs/images/feature-drive.webp" alt="Drive view: a 3D map seen from behind the car at sunset, with speed, next turn and music cards" width="100%">
+
 ### Real gauges from your OBD-II port
 Tachometer, speed, engine load, throttle, coolant, CVT fluid and battery, live from a Bluetooth OBD-II adapter.
 Trouble codes and readiness monitors are a tap away, and alerts pop up if something runs hot.
@@ -70,6 +78,16 @@ Trouble codes and readiness monitors are a tap away, and alerts pop up if someth
 <img src="docs/images/feature-styles.webp" alt="Racing, Retro, Neon Rain and Luxury styles" width="100%">
 
 ### And more
+- **Gas nearby:** the closest stations with directions, what you last paid at each, and this week's average for
+  your state (U.S. Energy Information Administration). Opens from Energy or when fuel runs low.
+- **Severe weather warnings:** National Weather Service alerts that matter on the road (tornado, flash flood,
+  severe storm, ice, snow, fog…) for where you are and where you're going, shown and read out.
+- **Camera warnings:** a heads-up before license plate readers (such as Flock) and speed cameras ahead, by voice,
+  chime or silently, from OpenStreetMap data.
+- **Smooth-driving score and mileage export:** a score for every trip, Business or Personal tags, and a CSV export
+  for taxes or work.
+- **Where did I park:** turn the car off and the spot goes to MPH Connect on your phone, with walking directions back.
+- **Settings search:** type what you're looking for at the top of Settings.
 - **Internet radio:** stations near you, search by name or genre, favorites; it plays like any music app, so your car's
   own screen and steering-wheel buttons work with it.
 - **Music on this phone:** songs, albums and artists stored on the device, with search and shuffle.
@@ -116,10 +134,9 @@ Planned for upcoming releases. Plans can change.
 
 - **Moving vs parked layouts:** bigger targets and fewer choices while driving.
 - **Customizable dock:** drag to reorder and pin your favorite apps and actions.
-- **Universal search:** settings, apps, contacts and places in one box.
+- **Universal search:** apps, contacts and places in the same box as settings.
 - **Widgets:** your favorite apps' widgets on the Cockpit.
 - **Weather radar** with the past hour of rain.
-- **Speed camera alerts.**
 - **Smarter suggestions:** the call, music or place you usually pick at this time.
 
 ## FAQ
@@ -133,8 +150,9 @@ inside Android Auto or CarPlay.
 
 **What data does it collect?** Nothing about you is collected: trips, fuel history and settings are stored on your
 device, and MPH Connect talks straight to your phone, encrypted, never through a server. A few features use online
-services: weather (Open-Meteo), map tiles (OpenFreeMap), place search (Photon), road data for directions
-(brouter.de) and the radio directory (Radio Browser), with your location rounded to about 1 km where one is needed.
+services: weather (Open-Meteo), weather alerts (National Weather Service), map tiles (OpenFreeMap), place search
+(Photon), road data for directions (brouter.de), camera locations (DeFlock and OpenStreetMap), gas price averages
+(EIA) and the radio directory (Radio Browser), with your location rounded to about 1 km where one is needed.
 See the [privacy policy](PRIVACY.md).
 
 **Is the code open source?** Not at the moment. This repository hosts the releases.
@@ -152,8 +170,10 @@ km/L o L/100 km** (Ajustes → Pantalla → Idioma y unidades; Auto sigue tu tel
 3. Para datos del motor necesitas un adaptador OBD-II compatible con ELM327. Bluetooth clásico funciona; Bluetooth LE y
    Wi-Fi están en **beta**.
 
-**Novedades:** diez estilos, radio por internet, un mapa en vivo que funciona sin señal, indicaciones paso a paso de
-MPH OS (también sin conexión), paneles del Cockpit que puedes reacomodar, la música guardada en el teléfono y
+**Novedades:** la **vista de manejo**, un mapa en 3D visto desde atrás de tu auto; gasolineras cercanas con el
+promedio semanal de tu estado; alertas de clima severo; avisos de cámaras (lectores de placas y de velocidad); una
+puntuación de manejo suave y exportar millaje; y **dónde me estacioné** en MPH Connect. Además: diez estilos, radio
+por internet, un mapa en vivo que funciona sin señal, indicaciones paso a paso de MPH OS (también sin conexión) y
 **MPH Connect** (beta) para ver la música, los mensajes y las llamadas de tu teléfono en la pantalla del auto.
 
 Es gratis. Si te sirve, puedes apoyar el desarrollo en **[Ko-fi](https://ko-fi.com/alexgalicea)**.

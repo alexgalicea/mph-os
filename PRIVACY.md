@@ -1,6 +1,6 @@
 # MPH OS privacy policy
 
-_Last updated: November 29, 2026_
+_Last updated: November 30, 2026_
 
 MPH OS is a home screen for Android in-car displays. It is built to work on your device, without accounts,
 ads or tracking. This policy covers the MPH OS app from Google Play and from this repository's Releases.
@@ -20,7 +20,8 @@ Everything MPH OS records or reads is kept on your device and is never uploaded 
 - **Downloaded maps and road data** for offline maps and directions, and the places you picked as destinations.
 - **MPH Connect** (optional): what your linked phone shares with your car screen (music, messages, calls) goes
   directly between the two devices over your local network or the phone's hotspot, encrypted with a key made
-  when you pair them. It never passes through a server.
+  when you pair them. It never passes through a server. This includes where you parked: when the car turns off,
+  the spot is sent only to your linked phone.
 
 You can erase all of it by clearing MPH OS's storage or uninstalling the app.
 
@@ -28,6 +29,17 @@ You can erase all of it by clearing MPH OS's storage or uninstalling the app.
 
 - **Weather**: your approximate location (rounded to about 1 km) is sent to
   [Open-Meteo](https://open-meteo.com/en/terms) to get the forecast. No other data is sent with it.
+- **Weather alerts** (optional, Settings → Navigation): your approximate location, and your route's destination
+  when you have one, both rounded to about 1 km, are sent to the U.S. National Weather Service
+  ([api.weather.gov](https://www.weather.gov/documentation/services-web-api)) every 10 minutes while the app is open.
+- **Camera warnings** (optional): camera locations are downloaded in large areas so your exact position isn't sent:
+  license plate readers from [DeFlock](https://deflock.me/) (regions of 20° by 20°) and speed cameras from
+  OpenStreetMap through the [Overpass API](https://overpass-api.de/) (a box of about 5° around you). Warnings are
+  worked out on your device.
+- **Gas nearby**: stations come from the map tiles below. The weekly average price is downloaded from the
+  [U.S. Energy Information Administration](https://www.eia.gov/) (nothing about you is sent), and your state is
+  looked up from your approximate location (rounded to about 1 km) through Photon. Live prices open GasBuddy, under
+  its own policy, only if you tap it.
 - **Map** (Cockpit live map, offline areas): map tiles are downloaded from [OpenFreeMap](https://openfreemap.org/)
   for the area shown or the area you choose to save. Like any web request, this reveals your device's IP address
   and which area's tiles are fetched.
@@ -53,7 +65,7 @@ you decline:
 
 | Permission | Used for |
 | --- | --- |
-| Location | Night mode at sunset, weather, the live map and directions, nearby radio stations, and GPS speed for the driving lock when no OBD adapter is connected |
+| Location | Night mode at sunset, weather and weather alerts, the live map, Drive view and directions, camera warnings, gas nearby, where you parked, nearby radio stations, and GPS speed for the driving lock when no OBD adapter is connected |
 | Bluetooth | Connecting to your OBD-II adapter and recognizing which driver's phone is connected |
 | Contacts, Phone | Favorites and one-tap calling |
 | Calendar | Today's events with directions |
