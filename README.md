@@ -47,10 +47,13 @@ data is saved. Google Maps and Waze are still one tap away.
 <img src="docs/images/feature-map.webp" alt="Cockpit with the live map in the big panel and the next turn" width="100%">
 
 ### Drive view: a 3D map from behind your car
-Tap **Drive view** on the map and it fills the screen, seen from just behind your car. The camera turns as you turn
-and pulls back as you speed up, buildings stand up in 3D, your route glows ahead and the sky follows the real
-sunrise and sunset where you are. See-through cards keep your speed, the next turn, music, fuel and arrival time
-on top. It's free and works offline wherever the map is saved.
+Tap **Drive view** on the map and it fills the screen, seen from just behind your car, like a driving game's chase
+camera. The car is drawn true to scale and drives smoothly between GPS updates, following the road's curves; where
+it sits across the road comes from your GPS, not a guess. Streets have their real number of lanes and lane lines
+from OpenStreetMap (double yellow, turn lanes, freeway lanes), sidewalks where there are some, and buildings with
+windows and floors at real size. In the U.S. the ground is aerial photos. Headlights light the road at night and
+the sky follows the real sunrise and sunset. See-through cards keep your speed, the next turn, music, fuel and
+arrival time on top. It's free and works offline wherever the map is saved.
 
 <img src="docs/images/feature-drive.webp" alt="Drive view: a 3D map seen from behind the car at sunset, with speed, next turn and music cards" width="100%">
 
@@ -78,6 +81,8 @@ Trouble codes and readiness monitors are a tap away, and alerts pop up if someth
 <img src="docs/images/feature-styles.webp" alt="Racing, Retro, Neon Rain and Luxury styles" width="100%">
 
 ### And more
+- **Media player:** the song's own colors, big art, swipe to skip, **lyrics** that follow the song (tap a line to jump
+  there; from LRCLIB) and **recently played** to start a song again in the app it played in.
 - **Gas nearby:** the closest stations with directions, what you last paid at each, and this week's average for
   your state (U.S. Energy Information Administration). Opens from Energy or when fuel runs low.
 - **Severe weather warnings:** National Weather Service alerts that matter on the road (tornado, flash flood,
@@ -94,7 +99,8 @@ Trouble codes and readiness monitors are a tap away, and alerts pop up if someth
 - **MPH Connect (beta):** a companion app for your phone. Link it once with a QR code and your car screen shows your
   phone's music, messages and calls, over your Wi-Fi or the phone's hotspot. Download `mph-connect-<version>.apk`
   from the same release.
-- **Set up for your car:** a short first-run setup picks your car (or year, make and model), so tank size, economy and redline fit it.
+- **Set up for your car:** pick yours from about 150 models in the U.S. and Latin America (or type the year, make and
+  model), so tank size, economy and redline fit it.
 - **Drive summary when you park:** distance, time, fuel and MPG against your average.
 - **Next turn and now playing on every screen,** in a slim bar wherever you are in the app.
 - **Spoken warnings:** overheating, charging, low battery and redline alerts read out over Maps and music.
@@ -170,7 +176,10 @@ km/L o L/100 km** (Ajustes → Pantalla → Idioma y unidades; Auto sigue tu tel
 3. Para datos del motor necesitas un adaptador OBD-II compatible con ELM327. Bluetooth clásico funciona; Bluetooth LE y
    Wi-Fi están en **beta**.
 
-**Novedades:** la **vista de manejo**, un mapa en 3D visto desde atrás de tu auto; gasolineras cercanas con el
+**Novedades:** la **vista de manejo** ahora es como la cámara de un juego de carros: tu auto a escala real se mueve
+suave con tu GPS, en su carril, con los carriles reales de cada calle, líneas pintadas, aceras y edificios con
+ventanas y pisos. El reproductor de música tiene **letras** que siguen la canción y **reproducido recientemente**, y
+puedes escoger tu auto entre unos 150 modelos. Antes: gasolineras cercanas con el
 promedio semanal de tu estado; alertas de clima severo; avisos de cámaras (lectores de placas y de velocidad); una
 puntuación de manejo suave y exportar millaje; y **dónde me estacioné** en MPH Connect. Además: diez estilos, radio
 por internet, un mapa en vivo que funciona sin señal, indicaciones paso a paso de MPH OS (también sin conexión) y
@@ -189,6 +198,8 @@ Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributor
 [OpenFreeMap](https://openfreemap.org/) © [OpenMapTiles](https://openmaptiles.org/). Directions by
 [BRouter](https://github.com/abrensch/brouter) (MIT). Place search by [Photon](https://photon.komoot.io/) (komoot).
 Radio stations from [Radio Browser](https://www.radio-browser.info/). Weather from [Open-Meteo](https://open-meteo.com/).
+Aerial photos from [USGS The National Map](https://www.usgs.gov/programs/national-geospatial-program/national-map)
+(USDA NAIP). Lyrics from [LRCLIB](https://lrclib.net/). 3D rendering with [three.js](https://threejs.org/) (MIT).
 
 ## Safety and license
 
